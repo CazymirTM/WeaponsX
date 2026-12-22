@@ -192,7 +192,8 @@ bodyguards are out and Ironbark is off.
 - Gjadir does nothing to the Trashbot boss, the Infinity Fork can't freeze or
   stun it, and the Blades Of Zavir don't set it (or Lootbots) on fire.
 - Planting a lot of crops starts raids, like always.
-- **Co-op hasn't been tested yet, and neither have bosses.** Reports are
+- **Co-op worked in a first two-player test on 1.0.7, not yet tried on 1.1.**
+  Bosses haven't been tested yet. Reports are
   welcome. In co-op everyone needs the same version.
 - It works together with SMWaystones, SMJobsSystem and WokyMenu.
 - The mod doesn't change any game files. The holding and reload animations are
