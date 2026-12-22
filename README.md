@@ -7,7 +7,7 @@ New weapons for **Scrap Mechanic Survival**, built on
 **Gravity Smasher**, the **Energy Sword**, the storm hammer **Gjadir**, the
 **Infinity Fork** and the **Blades Of Zavir**. More weapons are planned.
 
-> Requires **SMLoader 1.5.0+** · Scrap Mechanic **1.0.7a** (Steam, Windows x64) ·
+> Requires **SMLoader 1.5.0+** · Scrap Mechanic **1.1** (Steam, Windows x64) ·
 > Survival only · **every player in the world needs it**
 
 ## Bazooka
