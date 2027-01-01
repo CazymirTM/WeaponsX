@@ -5,7 +5,8 @@ Made for Scrap Mechanic 1.1 (Steam, Windows 64-bit).
 
 REQUIRES SMLoader 1.5.0 or newer: https://github.com/CazymirTM/SMLoader
 CO-OP: EVERY player in the world needs SMLoader + WeaponsX.
-       (Co-op has not been tested yet.)
+       (Co-op worked in a first two-player test on 1.0.7, not yet tried on 1.1.
+       The Gauntlets Of Doom haven't been tried in co-op.)
 
 INSTALL
 -------
@@ -36,8 +37,6 @@ USE
 - Energy Sword: 35 Metal Block Level 3, 10 Component Kit, 10 Circuit Board,
   15 Battery.
 - Energy Flux x18: 10 Metal Block Level 2, 2 Circuit Board, 6 Battery, 3 Glow.
-- Gauntlets Of Doom: 60 Metal Block Level 3, 20 Component Kit, 20 Circuit
-  Board, 25 Battery.
 - Bazooka and Gravity Smasher: left mouse fires, right mouse aims, R reloads the
   Gravity Smasher. Both reload by themselves when empty. The blasts also hurt
   you and break blocks.
