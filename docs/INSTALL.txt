@@ -16,8 +16,8 @@ INSTALL
    to merge with the existing SMLoader folder. It adds:
      SMLoader\mods\WeaponsX.dll
 4. Load a Survival world and look in any Craftbot.
-   Gjadir, the Infinity Fork and the Blades Of Zavir are not crafted: they
-   have to be found (see FOUND, NOT CRAFTED).
+   Gjadir, the Infinity Fork, the Blades Of Zavir and the Gauntlets Of Doom
+   are not crafted: they have to be found (see FOUND, NOT CRAFTED).
 
 Updating from an older version: just replace WeaponsX.dll. In co-op everyone needs the same
 version.
@@ -36,6 +36,8 @@ USE
 - Energy Sword: 35 Metal Block Level 3, 10 Component Kit, 10 Circuit Board,
   15 Battery.
 - Energy Flux x18: 10 Metal Block Level 2, 2 Circuit Board, 6 Battery, 3 Glow.
+- Gauntlets Of Doom: 60 Metal Block Level 3, 20 Component Kit, 20 Circuit
+  Board, 25 Battery.
 - Bazooka and Gravity Smasher: left mouse fires, right mouse aims, R reloads the
   Gravity Smasher. Both reload by themselves when empty. The blasts also hurt
   you and break blocks.
@@ -94,6 +96,24 @@ USE
                   (16 s cooldown)
     Robots they destroy make them hotter and stronger. That fades 3 in-game
     days after the first one.
+- Gauntlets Of Doom:
+    Left mouse    energy pulses, left and right hand by turns
+    Hold right    a beam that hits harder the longer you hold it, 5 s in all
+                  (16 s cooldown)
+    Hold F        Greenotic Magma: aim up to 32 m, let go. The pool spreads
+                  and burns every robot in it (22 s cooldown)
+    Tap Q         Energy Shield for 54 s: no damage, no projectiles
+                  (38 s cooldown)
+    Hold Q        Shadow: fly through anything as a ghost for up to 14 s.
+                  Q or left mouse lands there, R goes back (20 s cooldown).
+                  Your body stays behind and can be hurt.
+    Tap R         The Hell: two strong Farmbots fight for you for 2 minutes
+                  (1 min 35 s cooldown)
+    Hold R        Frankquilization: a robot fights for you for 60 s
+                  (34 s cooldown)
+    Always        high jumps, slow falls, no fall damage
+    Dark Matter   100 damage from robots fills the bar: for 30 s +100 health,
+                  50% more damage, 35% faster
 
 FOUND, NOT CRAFTED
 ------------------
@@ -103,6 +123,10 @@ FOUND, NOT CRAFTED
 - Blades Of Zavir: only in warehouses. 1 in 10 reward chests at the end of a
   level, or a loot crate there (Legendary 4 in 100, Epic 8 in 1000, rarely a
   common one).
+- Gauntlets Of Doom: destroy 120 robots. Then a small chapel rises at a random
+  place in the overworld, and a green marker shows the way. On its altar the
+  gauntlets cost 20 Ember, 20 Metal Block Level 3 and 30% of your health (it
+  never kills you).
 
 GOOD TO KNOW
 ------------

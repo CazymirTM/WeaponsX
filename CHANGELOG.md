@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.6 (2027-01-01)
+
+- New weapon: the **Gauntlets Of Doom**.
+- **They can't be crafted.** Destroy 120 robots and a small chapel rises at a
+  random place in the overworld, shown by a green marker. On its altar they
+  cost 20 Ember, 20 Metal Block Level 3 and 30% of your health.
+- **Energy pulses** from both hands in turn, and a **beam** that hits harder the
+  longer you hold it.
+- **Greenotic Magma**, a pool of green and black lava that spreads and burns the
+  robots in it.
+- **Energy Shield** against every attack and projectile, and **The Hell**, two
+  strong Farmbots that fight for you for 2 minutes.
+- **Frankquilization** turns a robot to your side for a minute.
+- **Shadow**: leave your body as a green ghost, fly through anything and land
+  somewhere else.
+- **Float** (high jumps, slow falls, no fall damage) and **Dark Matter**: damage
+  from robots charges the gauntlets for more health, damage and speed.
+- Own model, icon, sounds, effects and first- and third-person animations.
+- Fixed: coming up from the Blades Of Zavir's **Hell Teleport** wrote a script
+  error to the log and skipped the camera shake.
+
 ## 1.5 (2026-11-26)
 
 - New weapon: the **Blades Of Zavir**, two burning blades on chains. A nine-hit

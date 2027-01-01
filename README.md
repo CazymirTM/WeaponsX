@@ -5,7 +5,8 @@
 New weapons for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader): the **Bazooka**, the
 **Gravity Smasher**, the **Energy Sword**, the storm hammer **Gjadir**, the
-**Infinity Fork** and the **Blades Of Zavir**. More weapons are planned.
+**Infinity Fork**, the **Blades Of Zavir** and the **Gauntlets Of Doom**. More
+weapons are planned.
 
 > Requires **SMLoader 1.5.0+** · Scrap Mechanic **1.1** (Steam, Windows x64) ·
 > Survival only · **every player in the world needs it**
@@ -145,6 +146,50 @@ Two burning blades, one in each hand, on chains wound around your forearms.
 
 ![Hyperion Spin, Whiplash, Hell Teleport, Fire Aura](docs/zavir_action.jpg)
 
+## Gauntlets Of Doom
+
+![A mechanic in the Energy Shield between two Farmbots called by The Hell](docs/doom.jpg)
+
+Two gauntlets of black iron, full of green and black magic.
+
+| Control | What it does |
+|---|---|
+| **Left mouse** | Energy pulses, left hand first, then right, as long as you like |
+| **Hold right mouse** | A beam that hits harder the longer you hold it, 5 s in all, and bursts at the end (16 s cooldown; let go early and it refills) |
+| **Hold F** | **Greenotic Magma**: aim up to 32 m, let go. A pool of green and black lava spreads to 6 m and burns every robot in it (22 s cooldown) |
+| **Tap Q** | **Energy Shield**: a green bubble stops every attack and projectile for 54 s (38 s cooldown) |
+| **Hold Q** | **Shadow**: leave your body as a green ghost and fly through anything for up to 14 s. Q or left mouse lands and brings your body there, R goes back (20 s cooldown) |
+| **Tap R** | **The Hell**: two strong Farmbots fight for you for 2 minutes (1 min 35 s cooldown) |
+| **Hold R** | **Frankquilization**: aim at a robot, let go, and it fights for you for 60 s. Then it is hostile again (34 s cooldown) |
+
+- **Float:** while you hold the gauntlets you jump almost three times as high,
+  sink slowly and take no fall damage.
+- **Dark Matter:** damage that robots do to you fills the bar. At 100 the
+  gauntlets burn green for 30 s: +100 health, 50% more damage, 35% faster.
+- **Cooldowns start when the effect ends.** Only the magma's starts at once.
+- **Your body stays behind** while your shadow is out, and it can be hurt.
+- **They can't be crafted.** They wait in a chapel, see below.
+- **Made for them:** their own model, icon, sounds, effects and animations in
+  first and third person, and a panel with Dark Matter and cooldowns.
+
+![Beam, Greenotic Magma, Shadow, Dark Matter](docs/doom_action.jpg)
+
+### The chapel
+
+![The chapel of the Gauntlets Of Doom, outside and inside](docs/chapel.jpg)
+
+1. **Destroy 120 robots**, with any weapon. Every 30 robots you are told how far
+   you are. Each player has their own count, and it is saved.
+2. **A small chapel rises** at a random place in the overworld. A green marker
+   on your compass shows the way.
+3. **Claim the gauntlets on the altar.** They cost **20 Ember**, **20 Metal Block
+   Level 3** and **30% of your health** (it never kills you).
+
+- There is one chapel in a world, and every player with 120 robots can claim a
+  pair there.
+- Lost them? Claim a new pair for the same price.
+- Robots you destroyed before version 1.6 don't count.
+
 ## Recipes
 
 | Item | Craftbot recipe (unlocked from the start) |
@@ -159,12 +204,14 @@ Two burning blades, one in each hand, on chains wound around your forearms.
 Bazooka and Gravity Smasher: left mouse fires, right mouse aims.
 
 **Found, not crafted:** Gjadir, the Infinity Fork and the Blades Of Zavir are
-loot, and each find is marked with its own burst of light or fire.
+loot, and each find is marked with its own burst of light or fire. The
+Gauntlets Of Doom wait in their chapel.
 
 | Weapon | Where |
 |---|---|
 | Gjadir | Legendary loot crates (3 in 100), Epic loot crates (3 in 1000). Lightning strikes the crate when it drops. |
 | Infinity Fork | Farmbots (7 in 100), Haybots (1 in 200). |
+| Gauntlets Of Doom | The altar of the chapel, after 120 robots: 20 Ember, 20 Metal Block Level 3 and 30% of your health. |
 | Blades Of Zavir | Only in warehouses: the reward chest at the end of a level (1 in 10), or a loot crate there (Legendary 4 in 100, Epic 8 in 1000, common 15 in 10000). |
 
 ## Install
@@ -191,8 +238,14 @@ bodyguards are out and Ironbark is off.
   those keys in the game.
 - Gjadir does nothing to the Trashbot boss, the Infinity Fork can't freeze or
   stun it, and the Blades Of Zavir don't set it (or Lootbots) on fire.
+- Lootbots, Seedbots and the Trashbot can't be turned with Frankquilization.
+- Robots you turned and the Farmbots of The Hell don't stay when you reload the
+  world.
+- The shadow flies with W, A, S, D, Space and Ctrl, even if you changed those
+  keys in the game.
 - Planting a lot of crops starts raids, like always.
-- **Co-op worked in a first two-player test on 1.0.7, not yet tried on 1.1.**
+- **Co-op worked in a first two-player test on 1.0.7, not yet tried on 1.1**,
+  and the Gauntlets Of Doom haven't been tried in co-op at all.
   Bosses haven't been tested yet. Reports are
   welcome. In co-op everyone needs the same version.
 - It works together with SMWaystones, SMJobsSystem and WokyMenu.
