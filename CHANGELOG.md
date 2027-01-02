@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.7 (2027-01-02)
+
+- **Gjadir is earned now.** It no longer lies in loot crates. Finish 15 story
+  quests and destroy 150 robots, each player for themselves, and it falls from
+  Valhalla.
+- The fall: the sky opens, a comet crosses the map and leaves a **big crater at
+  a random place** in the overworld. A golden marker shows the way.
+- Only the player it came for can lift it. Gjadirs you already own stay.
+- Defeating the Trashbot boss counts as a destroyed robot, for Gjadir and for
+  the Gauntlets Of Doom.
+
 ## 1.6 (2027-01-01)
 
 - New weapon: the **Gauntlets Of Doom**.

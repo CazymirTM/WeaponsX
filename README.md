@@ -95,6 +95,24 @@ it runs out, only swings, the call and bare hands work until it is back to 20
 
 ![Thunder strike, lightning chain, lightning strike, Bifrost](docs/gjadir_action.jpg)
 
+### Becoming worthy
+
+![The crater of the fallen Gjadir, with glowing cracks around the hammer](docs/crater.jpg)
+
+- You need **15 finished story quests** and **150 destroyed robots**. Every
+  player is counted on their own, and messages tell you how far you are.
+- Then the sky opens and Gjadir falls like a comet into a **big crater at a
+  random place** in the overworld. A golden marker leads you there.
+- **Only the player it came for can lift it.**
+- It falls once per player and world, so don't throw it away.
+- Builder quests (the ones marked as side quests) don't count as story quests.
+  The trader's quest does.
+- A quest counts for everyone who is in the game when it is finished. Quests
+  finished before version 1.7 count for everyone who had played in that world.
+- It is one robot count for Gjadir and the Gauntlets Of Doom. Robots you
+  destroyed before version 1.6 don't count.
+- Gjadirs you already own stay as they are.
+
 ## Infinity Fork
 
 ![A mechanic with the Infinity Fork between two glowing Haybot bodyguards](docs/fork.jpg)
@@ -203,13 +221,14 @@ Two gauntlets of black iron, full of green and black magic.
 
 Bazooka and Gravity Smasher: left mouse fires, right mouse aims.
 
-**Found, not crafted:** Gjadir, the Infinity Fork and the Blades Of Zavir are
-loot, and each find is marked with its own burst of light or fire. The
-Gauntlets Of Doom wait in their chapel.
+**Earned or found, not crafted:** Gjadir falls from Valhalla for whoever is
+worthy, and the Gauntlets Of Doom wait in their chapel. The Infinity Fork and
+the Blades Of Zavir are loot, and each find is marked with its own burst of
+light or fire.
 
 | Weapon | Where |
 |---|---|
-| Gjadir | Legendary loot crates (3 in 100), Epic loot crates (3 in 1000). Lightning strikes the crate when it drops. |
+| Gjadir | A crater at a random place in the overworld, once you have finished 15 story quests and destroyed 150 robots. |
 | Infinity Fork | Farmbots (7 in 100), Haybots (1 in 200). |
 | Gauntlets Of Doom | The altar of the chapel, after 120 robots: 20 Ember, 20 Metal Block Level 3 and 30% of your health. |
 | Blades Of Zavir | Only in warehouses: the reward chest at the end of a level (1 in 10), or a loot crate there (Legendary 4 in 100, Epic 8 in 1000, common 15 in 10000). |
@@ -245,9 +264,8 @@ bodyguards are out and Ironbark is off.
   keys in the game.
 - Planting a lot of crops starts raids, like always.
 - **Co-op worked in a first two-player test on 1.0.7, not yet tried on 1.1**,
-  and the Gauntlets Of Doom haven't been tried in co-op at all.
-  Bosses haven't been tested yet. Reports are
-  welcome. In co-op everyone needs the same version.
+  and the Gauntlets Of Doom and the fall of Gjadir haven't been tried in co-op
+  at all. Bosses haven't been tested yet. Reports are welcome. In co-op everyone needs the same version.
 - It works together with SMWaystones, SMJobsSystem and WokyMenu.
 - The mod doesn't change any game files. The holding and reload animations are
   made on your computer from the game's own files; none of those are in the mod.

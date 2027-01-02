@@ -6,7 +6,7 @@ Made for Scrap Mechanic 1.1 (Steam, Windows 64-bit).
 REQUIRES SMLoader 1.5.0 or newer: https://github.com/CazymirTM/SMLoader
 CO-OP: EVERY player in the world needs SMLoader + WeaponsX.
        (Co-op worked in a first two-player test on 1.0.7, not yet tried on 1.1.
-       The Gauntlets Of Doom haven't been tried in co-op.)
+       The Gauntlets Of Doom and the fall of Gjadir haven't been tried in co-op.)
 
 INSTALL
 -------
@@ -18,7 +18,7 @@ INSTALL
      SMLoader\mods\WeaponsX.dll
 4. Load a Survival world and look in any Craftbot.
    Gjadir, the Infinity Fork, the Blades Of Zavir and the Gauntlets Of Doom
-   are not crafted: they have to be found (see FOUND, NOT CRAFTED).
+   are not crafted: see EARNED OR FOUND, NOT CRAFTED.
 
 Updating from an older version: just replace WeaponsX.dll. In co-op everyone needs the same
 version.
@@ -114,10 +114,12 @@ USE
     Dark Matter   100 damage from robots fills the bar: for 30 s +100 health,
                   50% more damage, 35% faster
 
-FOUND, NOT CRAFTED
-------------------
-- Gjadir: about 3 in 100 Legendary loot crates and 3 in 1000 Epic loot crates.
-  Lightning strikes the crate when it drops.
+EARNED OR FOUND, NOT CRAFTED
+----------------------------
+- Gjadir: finish 15 story quests and destroy 150 robots, each player for
+  themselves. Then it falls from Valhalla and leaves a big crater at a random
+  place in the overworld; a golden marker shows the way. Only the player it
+  came for can lift it, and it falls once per player and world.
 - Infinity Fork: about 7 in 100 Farmbots and 1 in 200 Haybots drop it.
 - Blades Of Zavir: only in warehouses. 1 in 10 reward chests at the end of a
   level, or a loot crate there (Legendary 4 in 100, Epic 8 in 1000, rarely a
